@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Serwis rowerowy Trzebnica (Raszów) - naprawy, przeglądy, renowacje | ReBike Serwis</title>
+<meta name="description" content="ReBike Serwis w Raszowie koło Trzebnicy: przeglądy, naprawy i renowacje rowerów górskich, szosowych, gravelowych i elektrycznych. Odbiór i dowóz roweru od drzwi do drzwi. Tel. 503 154 787.">
+<link rel="canonical" href="https://rebikeserwis.pl/">
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0A1A2F">
+<link rel="preload" as="image" type="image/webp" href="img/hero-900.webp" imagesrcset="img/hero-600.webp 600w, img/hero-900.webp 900w, img/hero-1200.webp 1200w, img/hero-1440.webp 1440w" imagesizes="(min-width: 960px) 50vw, 100vw" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/aileron-800.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/roboto-400.woff2" crossorigin>
+<style>
+@font-face{font-family:Aileron;src:url(fonts/aileron-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Aileron;src:url(fonts/aileron-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Roboto;src:url(fonts/roboto-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:Roboto;src:url(fonts/roboto-400-ext.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0100-02AF}
+@font-face{font-family:Roboto;src:url(fonts/roboto-500.woff2) format("woff2");font-weight:500;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:Roboto;src:url(fonts/roboto-500-ext.woff2) format("woff2");font-weight:500;font-display:swap;unicode-range:U+0100-02AF}
+@font-face{font-family:"Ail fb";src:local("Arial Black"),local("Arial");size-adjust:88%}
+@font-face{font-family:"Rob fb";src:local("Arial");size-adjust:99%}
+:root{--navy:#0A1A2F;--navy2:#10243F;--blue:#2D7DD2;--blue-l:#4FA3FF;--blue-d:#1F5FAF;--graf:#1C1C1E;--silver:#C9CDD2;--grey:#F2F4F7;--line:#DCE1E7;--txt:#1C1C1E;--muted:#4A5361;--w:1280px;--sk:-12deg}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--txt);font:400 17px/1.65 Roboto,"Rob fb",system-ui,sans-serif;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Aileron,"Ail fb",sans-serif;font-weight:800;margin:0;color:var(--navy);letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.4vw,52px);line-height:1.02}
+h3{font-size:22px;line-height:1.15}
+p{margin:0 0 14px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+.sec{padding:104px 0}
+.lead{font-size:19px;color:var(--muted);max-width:660px;margin-top:18px}
+/* lokalizacja jak w identyfikacji: Aileron SemiBold, szeroki odstęp liter */
+.loc{font:600 14px/1.3 Aileron,"Ail fb",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--blue-l)}
+/* przycisk pochylony jak litery logo */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 30px;font:500 17px/1 Roboto,"Rob fb",sans-serif;text-decoration:none;color:#fff;background:none;border:0;cursor:pointer;isolation:isolate}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--blue-d);border-radius:8px;transform:skewX(var(--sk));transition:background .2s}
+.btn:hover::before{background:#18508F}
+.btn-line::before{background:transparent;box-shadow:inset 0 0 0 2px var(--blue-l)}
+.btn-line:hover::before{background:rgba(79,163,255,.14)}
+.btn-dark{color:var(--navy)}
+.btn-dark::before{background:transparent;box-shadow:inset 0 0 0 2px var(--navy)}
+.btn-dark:hover::before{background:var(--grey)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* nagłówek */
+.top{position:fixed;top:0;left:0;right:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.brand{display:block;flex:none}
+.brand img{width:176px;height:auto}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{text-decoration:none;font-weight:500;font-size:16px;color:var(--navy);padding:8px 0;border-bottom:2px solid transparent}
+.nav a:hover,.nav a.on{border-color:var(--blue)}
+.nav .btn{color:#fff;padding:0 24px;min-height:48px;border:0;margin-left:6px}
+.burger{display:none;width:48px;height:48px;border:0;background:transparent;cursor:pointer;position:relative}
+.burger span,.burger::before,.burger::after{content:"";position:absolute;left:12px;width:24px;height:2.5px;background:var(--navy);transition:transform .25s,opacity .2s}
+.burger::before{top:16px}.burger span{top:23px}.burger::after{top:30px}
+.menu-on .burger::before{transform:translateY(7px) rotate(45deg)}
+.menu-on .burger span{opacity:0}
+.menu-on .burger::after{transform:translateY(-7px) rotate(-45deg)}
+
+/* pierwszy ekran: granatowy panel + zdjęcie ścięte pod kątem logo */
+.hero{position:relative;margin-top:72px;background:var(--navy);color:#fff;display:grid;grid-template-columns:1fr 1fr;min-height:min(calc(100svh - 72px),980px);overflow:hidden}
+.hero-txt{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;padding:72px 48px 72px max(24px,calc((100vw - var(--w))/2 + 24px))}
+.hero h1{color:#fff;font-size:clamp(40px,4.6vw,72px);line-height:.98;margin:18px 0 0;max-width:640px}
+.hero h1 span{display:block;color:var(--blue-l)}
+.hero .lead{color:var(--silver);margin-top:24px;max-width:540px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:16px 22px;margin-top:34px}
+.ocena{display:flex;align-items:center;gap:10px;margin-top:34px;font-size:15px;color:var(--silver);text-decoration:none}
+.ocena b{font:800 22px/1 Aileron,"Ail fb",sans-serif;color:#fff}
+.ocena i{font-style:normal;color:var(--blue-l);letter-spacing:2px}
+.ocena:hover span{text-decoration:underline}
+.hero-img{position:relative;order:2;background:var(--blue);clip-path:polygon(17% 0,100% 0,100% 100%,0 100%)}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;clip-path:polygon(calc(17% + 9px) 0,100% 0,100% 100%,9px 100%)}
+
+/* usługi */
+.uslugi-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.wstegi{display:flex;flex-wrap:wrap;gap:10px 14px;margin:0;padding:0;list-style:none}
+.wstegi li{position:relative;padding:10px 22px;color:#fff;font:600 15px/1 Aileron,"Ail fb",sans-serif;letter-spacing:.06em;isolation:isolate}
+.wstegi li::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--blue-d),#215FB0);border-radius:6px 22px 22px 6px;transform:skewX(var(--sk))}
+.karty{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px}
+.karta{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.karta-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--grey)}
+.karta-img img{width:100%;height:100%;object-fit:cover}
+.karta-img::after{content:"";position:absolute;left:-2px;right:-2px;bottom:-1px;height:26px;background:#fff;clip-path:polygon(0 100%,100% 0,100% 100%)}
+.karta-txt{padding:6px 26px 26px}
+.karta h3{margin-bottom:12px}
+.karta ul{margin:0;padding:0;list-style:none;color:var(--muted);font-size:16px}
+.karta li{position:relative;padding:5px 0 5px 22px;border-top:1px solid var(--grey)}
+.karta li:first-child{border-top:0}
+.karta li::before{content:"";position:absolute;left:2px;top:14px;width:9px;height:9px;background:var(--blue);transform:skewX(var(--sk))}
+.rowery-typy{margin-top:40px;padding-top:28px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 36px;align-items:center;color:var(--muted)}
+.rowery-typy b{color:var(--navy);font:800 18px/1.2 Aileron,"Ail fb",sans-serif}
+
+/* serwis mobilny */
+.mobilny{background:var(--grey)}
+.mob-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:72px;align-items:center}
+.kroki{list-style:none;margin:40px 0 0;padding:0 0 0 34px;border-left:3px dashed var(--blue)}
+.kroki li{position:relative;padding:0 0 30px}
+.kroki li:last-child{padding-bottom:0}
+.kroki li::before{content:"";position:absolute;left:-46px;top:6px;width:20px;height:20px;background:var(--blue-d);border:4px solid var(--grey);border-radius:4px;transform:skewX(var(--sk))}
+.kroki b{display:block;font:800 22px/1.2 Aileron,"Ail fb",sans-serif;color:var(--navy);margin-bottom:4px}
+.kroki p{margin:0;color:var(--muted)}
+.dowoz{position:relative;margin-top:40px;padding:22px 28px;color:#fff;isolation:isolate;max-width:560px}
+.dowoz::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--navy);border-radius:8px 30px 30px 8px;transform:skewX(-8deg)}
+.dowoz strong{display:block;font:800 19px/1.25 Aileron,"Ail fb",sans-serif;margin-bottom:4px}
+.dowoz span{color:var(--silver);font-size:16px}
+.ramka{position:relative;border-radius:10px;overflow:hidden;clip-path:polygon(14% 0,100% 0,100% 100%,0 100%,0 22%);aspect-ratio:4/5;background:#d8dde3}
+.ramka img{width:100%;height:100%;object-fit:cover}
+
+/* o serwisie */
+.o-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:center}
+.o-img{position:relative}
+.o-img .ramka{clip-path:polygon(0 0,86% 0,100% 18%,100% 100%,0 100%)}
+.o-txt p{color:var(--muted);font-size:18px}
+.o-txt h2{margin-bottom:24px}
+.marki{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;padding:0;list-style:none}
+.marki li{border:1.5px solid var(--line);border-radius:6px;padding:8px 14px;font:600 14px/1 Aileron,"Ail fb",sans-serif;letter-spacing:.06em;color:var(--navy)}
+
+/* rowery z warsztatu */
+.galeria{background:#fff;padding-top:0}
+.gal-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+.gal-nav{display:flex;gap:12px}
+.gal-nav button{width:52px;height:52px;border:2px solid var(--navy);background:#fff;border-radius:8px;cursor:pointer;display:grid;place-items:center;transform:skewX(var(--sk))}
+.gal-nav button:hover{background:var(--grey)}
+.gal-nav svg{width:22px;height:22px;transform:skewX(12deg)}
+.pas{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding:0 max(24px,calc((100vw - var(--w))/2 + 24px)) 18px;scrollbar-width:thin;cursor:grab}
+.pas.drag{cursor:grabbing;scroll-snap-type:none}
+.pas figure{flex:0 0 clamp(240px,24vw,330px);margin:0;scroll-snap-align:start;border-radius:10px;overflow:hidden;aspect-ratio:3/4;background:var(--grey)}
+.pas img{width:100%;height:100%;object-fit:cover;pointer-events:none;user-select:none}
+
+/* opinie */
+.opinie{background:var(--grey)}
+.op-head{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.nota{display:flex;align-items:baseline;gap:12px}
+.nota b{font:800 64px/1 Aileron,"Ail fb",sans-serif;color:var(--blue-d)}
+.nota span{color:var(--muted);font-size:16px}
+.op-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}
+.op{background:#fff;border-radius:10px;padding:30px 30px 26px;margin:0;border-top:5px solid var(--blue)}
+.op p{font-size:17px;color:var(--txt)}
+.op .gw{color:var(--blue-d);letter-spacing:3px;font-size:18px;margin-bottom:10px;display:block}
+.op footer{color:var(--muted);font-size:15px;font-weight:500}
+.op-link{display:inline-block;margin-top:32px;color:var(--blue-d);font-weight:500;padding:12px 0}
+
+/* kontakt */
+.kontakt{position:relative;background:var(--navy);color:#fff;padding:110px 0 0;overflow:hidden}
+.kontakt::before{content:"";position:absolute;top:-1px;left:0;right:0;height:56px;background:var(--grey);clip-path:polygon(0 0,100% 0,0 100%)}
+.kontakt h2{color:#fff}
+.k-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;margin-top:44px;align-items:start}
+.dane{display:grid;gap:26px}
+.dane a{text-decoration:none}
+.dane .w{display:block;font:600 13px/1 Aileron,"Ail fb",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--blue-l);margin-bottom:8px}
+.dane .v{font-size:19px;color:#fff}
+.dane .tel{font:800 34px/1.1 Aileron,"Ail fb",sans-serif}
+.dane a.v:hover,.dane a.tel:hover{color:var(--blue-l)}
+.godz{width:100%;max-width:360px;border-collapse:collapse;font-size:16px;color:var(--silver)}
+.godz td{padding:5px 0;border-bottom:1px solid rgba(201,205,210,.18)}
+.godz td+td{text-align:right;color:#fff}
+.soc{display:flex;gap:14px;flex-wrap:wrap}
+.soc a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:1.5px solid rgba(201,205,210,.4);border-radius:8px;font-weight:500}
+.soc a:hover{border-color:var(--blue-l)}
+.mapa{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/3.4;background:var(--navy2);clip-path:polygon(10% 0,100% 0,100% 100%,0 100%,0 14%)}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mapa-btn{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:24px;color:var(--silver)}
+.mapa-btn strong{color:#fff;font:800 24px/1.2 Aileron,"Ail fb",sans-serif}
+.stopka{margin-top:96px;border-top:1px solid rgba(201,205,210,.18);padding:30px 0 34px}
+.stopka .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px 32px;flex-wrap:wrap;font-size:15px;color:var(--silver)}
+.stopka img{width:150px}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+@media (min-width:1300px){.hero{grid-template-columns:calc((100vw - var(--w))/2 + 700px) 1fr}.hero h1{max-width:700px}}
+/* tablet */
+@media (max-width:1100px){
+ .nav{gap:22px}
+ .karty{grid-template-columns:repeat(2,1fr)}
+ .op-grid{grid-template-columns:1fr 1fr}
+ .op-grid .op:last-child{grid-column:1/-1}
+}
+@media (max-width:959px){
+ .burger{display:block}
+ .nav{position:fixed;top:72px;left:0;right:0;bottom:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:12px 24px 32px;transform:translateX(100%);transition:transform .3s;overflow-y:auto}
+ .menu-on .nav{transform:none}
+ .nav a{font:800 26px/1.2 Aileron,"Ail fb",sans-serif;padding:16px 0;border-bottom:1px solid var(--line)}
+ .nav .btn{margin:24px 0 0 6px;font:500 18px/1 Roboto,"Rob fb",sans-serif;border:0;min-height:56px}
+ .hero{display:flex;flex-direction:column;justify-content:flex-end;min-height:calc(100svh - 72px)}
+ .hero-img{position:absolute;inset:0;clip-path:none}
+ .hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,26,47,.30) 0%,rgba(10,26,47,.72) 30%,rgba(10,26,47,.9) 52%,var(--navy) 78%)}
+ .hero-img img{clip-path:none}
+ .hero-txt{padding:120px 24px 34px;justify-content:flex-end;flex:1}
+ .mob-grid,.o-grid,.k-grid{grid-template-columns:1fr;gap:48px}
+ .o-img{max-width:520px}
+ .ramka{max-height:560px}
+}
+@media (max-width:640px){
+ body{font-size:16.5px}
+ .sec{padding:72px 0}
+ .wrap{padding:0 20px}
+ .top .wrap{height:64px}
+ .hero{margin-top:64px;min-height:calc(100svh - 64px)}
+ .nav{top:64px}
+ html{scroll-padding-top:68px}
+ .brand img{width:150px}
+ .hero-txt{padding:96px 20px 26px}
+ .hero h1{font-size:clamp(33px,9.6vw,44px);margin-top:12px}
+ .hero .lead{font-size:16.5px;margin-top:14px;line-height:1.55}
+ .loc{font-size:12.5px;letter-spacing:.16em}
+ .hero-cta{flex-direction:column;align-items:stretch;gap:12px;margin-top:24px}
+ .hero-cta .btn{min-height:54px;margin:0 6px}
+ .ocena{margin-top:18px;font-size:14px}
+ .karty{grid-template-columns:1fr;gap:16px;margin-top:36px}
+ .karta{flex-direction:row}
+ .karta-img{flex:0 0 112px;aspect-ratio:auto}
+ .karta-img::after{display:none}
+ .karta-txt{padding:16px 16px 14px}
+ .karta h3{font-size:19px;margin-bottom:6px}
+ .karta ul{font-size:15px}
+ .karta li{padding:3px 0 3px 18px;border:0}
+ .karta li::before{top:11px;width:7px;height:7px}
+ .op-grid{grid-template-columns:1fr;gap:16px}
+ .gal-nav{display:none}
+ .pas{padding:0 20px 14px}
+ .pas figure{flex-basis:72vw}
+ .dane .tel{font-size:30px}
+ .kontakt{padding-top:90px}
+ .kontakt::before{height:36px}
+ .stopka{margin-top:64px}
+}
+@media (max-height:700px) and (max-width:640px){
+ .hero-txt{padding-top:80px;padding-bottom:20px}
+ .hero h1{font-size:clamp(31px,9vw,40px)}
+ .hero .lead{font-size:16px;line-height:1.5}
+ .hero-cta{margin-top:20px;gap:10px}
+ .hero-cta .btn{min-height:50px}
+ .ocena{display:none}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://rebikeserwis.pl/#serwis","name":"ReBike Serwis","alternateName":"ReBike Serwis Rowerowy Wojciech Maleszka","description":"Serwis rowerowy w Raszowie koło Trzebnicy: przeglądy, naprawy i renowacje rowerów. Odbiór i dowóz roweru.","url":"https://rebikeserwis.pl/","logo":"https://rebikeserwis.pl/favicon-192.png","image":"https://rebikeserwis.pl/img/hero-1200.webp","telephone":"+48503154787","email":"serwisrebike@gmail.com","address":{"@type":"PostalAddress","streetAddress":"ul. Myśliwska 39","postalCode":"55-100","addressLocality":"Raszów","addressRegion":"dolnośląskie","addressCountry":"PL"},"areaServed":["Trzebnica","Wrocław","powiat trzebnicki"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Thursday","Friday"],"opens":"10:00","closes":"14:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday"],"opens":"12:00","closes":"17:00"}],"sameAs":["https://www.facebook.com/ReBikeSerwis/","https://www.instagram.com/rebike.serwis/"]}
+</script>
+</head>
+<body>
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="ReBike Serwis - strona główna"><img src="img/logo-v1-400.webp" srcset="img/logo-v1-400.webp 400w, img/logo-v1-600.webp 600w" sizes="176px" width="400" height="88" alt="ReBike Serwis"></a>
+  <nav class="nav" id="nav" aria-label="Menu główne">
+   <a href="#uslugi">Usługi</a>
+   <a href="#mobilny">Serwis mobilny</a>
+   <a href="#o-serwisie">O serwisie</a>
+   <a href="#opinie">Opinie</a>
+   <a href="#kontakt">Kontakt</a>
+   <a class="btn" href="tel:+48503154787">503 154 787</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+ </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="h1">
+ <div class="hero-img"><img src="img/hero-900.webp" srcset="img/hero-600.webp 600w, img/hero-900.webp 900w, img/hero-1200.webp 1200w, img/hero-1440.webp 1440w" sizes="(min-width: 960px) 50vw, 100vw" width="1440" height="1920" alt="Rower górski na stojaku serwisowym Park Tool w warsztacie ReBike" fetchpriority="high"></div>
+ <div class="hero-txt">
+  <p class="loc">Raszów &middot; Trzebnica &middot; Wrocław</p>
+  <h1 id="h1">Serwis rowerowy w&nbsp;Trzebnicy <span>Twój rower znów gotowy do jazdy</span></h1>
+  <p class="lead">Naprawy, przeglądy i renowacje rowerów górskich, szosowych, gravelowych i elektrycznych. Jeśli nie możesz przyjechać, odbiorę rower spod Twoich drzwi.</p>
+  <div class="hero-cta">
+   <a class="btn" href="tel:+48503154787"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Umów serwis: 503 154 787</a>
+   <a class="btn btn-line" href="#uslugi">Zakres usług</a>
+  </div>
+  <a class="ocena" href="https://share.google/vZAXe9lfv4v6LJbVP" rel="noopener"><b>5,0</b><i aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</i><span>35 opinii w Google</span></a>
+ </div>
+</section>
+
+<section class="sec" id="uslugi" aria-labelledby="h-uslugi">
+ <div class="wrap">
+  <div class="uslugi-head">
+   <div>
+    <h2 id="h-uslugi">Zakres usług</h2>
+    <p class="lead">Od drobnej regulacji przed weekendową trasą po pełną renowację roweru. Zadzwoń albo napisz, opisz, co się dzieje z rowerem, a umówimy termin.</p>
+   </div>
+   <ul class="wstegi" aria-label="Główne usługi"><li>Naprawy</li><li>Przeglądy</li><li>Renowacje</li></ul>
+  </div>
+  <div class="karty">
+   <article class="karta">
+    <div class="karta-img"><img src="img/przeglad-480.webp" srcset="img/przeglad-480.webp 480w, img/przeglad-720.webp 720w" sizes="(max-width:640px) 112px, (max-width:1100px) 46vw, 400px" width="480" height="640" loading="lazy" alt="Rower szosowy po przeglądzie w warsztacie ReBike"></div>
+    <div class="karta-txt"><h3>Przeglądy</h3><ul><li>przegląd okresowy i przed sezonem</li><li>regulacja przerzutek i hamulców</li><li>kontrola luzów, smarowanie</li></ul></div>
+   </article>
+   <article class="karta">
+    <div class="karta-img"><img src="img/naped-480.webp" srcset="img/naped-480.webp 480w, img/naped-720.webp 720w" sizes="(max-width:640px) 112px, (max-width:1100px) 46vw, 400px" width="480" height="640" loading="lazy" alt="Kaseta i przerzutka roweru górskiego po regulacji"></div>
+    <div class="karta-txt"><h3>Naprawy i napęd</h3><ul><li>wymiana linek, pancerzy i łańcucha</li><li>suport, stery, kaseta</li><li>regulacja napędu i hamulców</li></ul></div>
+   </article>
+   <article class="karta">
+    <div class="karta-img"><img src="img/kola-480.webp" srcset="img/kola-480.webp 480w, img/kola-720.webp 720w" sizes="(max-width:640px) 112px, (max-width:1100px) 46vw, 400px" width="480" height="640" loading="lazy" alt="Serwis koła rowerowego w rękawicach Muc-Off"></div>
+    <div class="karta-txt"><h3>Koła i opony</h3><ul><li>centrowanie kół</li><li>budowa kół</li><li>montaż opon bezdętkowych</li></ul></div>
+   </article>
+   <article class="karta">
+    <div class="karta-img"><img src="img/amortyzator-480.webp" srcset="img/amortyzator-480.webp 480w, img/amortyzator-720.webp 720w" sizes="(max-width:640px) 112px, (max-width:1100px) 46vw, 400px" width="480" height="640" loading="lazy" alt="Amortyzator FOX w rowerze górskim"></div>
+    <div class="karta-txt"><h3>Amortyzatory</h3><ul><li>serwis zawieszenia</li><li>serwis zerowy nowego amortyzatora</li><li>rowery MTB i elektryczne</li></ul></div>
+   </article>
+   <article class="karta">
+    <div class="karta-img"><img src="img/wosk-480.webp" srcset="img/wosk-480.webp 480w, img/wosk-720.webp 720w" sizes="(max-width:640px) 112px, (max-width:1100px) 46vw, 400px" width="480" height="640" loading="lazy" alt="Korba i zębatki napędu Shimano Deore"></div>
+    <div class="karta-txt"><h3>Napęd na wosk</h3><ul><li>konwersja napędu na wosk</li><li>czystszy łańcuch, cichsza praca</li><li>dłuższa żywotność napędu</li></ul></div>
+   </article>
+   <article class="karta">
+    <div class="karta-img"><img src="img/pielegnacja-480.webp" srcset="img/pielegnacja-480.webp 480w, img/pielegnacja-720.webp 720w" sizes="(max-width:640px) 112px, (max-width:1100px) 46vw, 400px" width="480" height="600" loading="lazy" alt="Środki do mycia i smarowania Muc-Off i Park Tool"></div>
+    <div class="karta-txt"><h3>Mycie i renowacje</h3><ul><li>mycie i pielęgnacja roweru</li><li>renowacja starszych rowerów</li><li>czyszczenie i smarowanie napędu</li></ul></div>
+   </article>
+  </div>
+  <div class="rowery-typy"><b>Serwisuję:</b><span>rowery górskie (MTB)</span><span>szosowe</span><span>gravelowe</span><span>elektryczne</span></div>
+ </div>
+</section>
+
+<section class="sec mobilny" id="mobilny" aria-labelledby="h-mob">
+ <div class="wrap mob-grid">
+  <div>
+   <p class="loc" style="color:var(--blue-d)">Od drzwi do drzwi</p>
+   <h2 id="h-mob" style="margin-top:14px">Mobilny serwis rowerowy</h2>
+   <ol class="kroki">
+    <li><b>Odbiorę</b><p>Umów się na dogodny termin, a ja odbiorę rower spod Twoich drzwi.</p></li>
+    <li><b>Naprawię</b><p>Profesjonalnie naprawię Twój rower u mnie w warsztacie.</p></li>
+    <li><b>Odwiozę</b><p>Dostarczę Ci gotowy do jazdy rower.</p></li>
+   </ol>
+   <p class="dowoz"><strong>Bezpłatny transport</strong><span>na terenie Wrocławia i powiatu trzebnickiego przy usłudze powyżej 300&nbsp;zł.</span></p>
+  </div>
+  <div class="ramka"><img src="img/kola-720.webp" srcset="img/kola-480.webp 480w, img/kola-720.webp 720w, img/kola-960.webp 960w" sizes="(max-width:959px) 92vw, 560px" width="720" height="960" loading="lazy" alt="Mechanik ReBike przy kole roweru szosowego"></div>
+ </div>
+</section>
+
+<section class="sec" id="o-serwisie" aria-labelledby="h-o">
+ <div class="wrap o-grid">
+  <div class="o-img"><div class="ramka"><img src="img/wojciech-720.webp" srcset="img/wojciech-480.webp 480w, img/wojciech-720.webp 720w, img/wojciech-960.webp 960w" sizes="(max-width:959px) 92vw, 540px" width="720" height="900" loading="lazy" alt="Wojciech Maleszka w warsztacie ReBike Serwis"></div></div>
+  <div class="o-txt">
+   <h2 id="h-o">Warsztat w Raszowie pod Trzebnicą</h2>
+   <p>ReBike Serwis prowadzi Wojciech Maleszka. Na co dzień prowadzę też treningi kolarskie w Maleszka Cycling, więc wiem, jak sprzęt ma pracować na trasie, a nie tylko na stojaku.</p>
+   <p>Warsztat jest wyposażony w narzędzia Park Tool, a do mycia, smarowania i wymiany linek używam sprawdzonych marek. Serwis umawiasz telefonicznie albo w wiadomości na Facebooku lub Instagramie.</p>
+   <ul class="marki" aria-label="Narzędzia i środki w warsztacie"><li>Park Tool</li><li>Muc-Off</li><li>Finish Line</li><li>Jagwire</li></ul>
+   <div style="margin-top:34px"><a class="btn" href="tel:+48503154787">Zadzwoń: 503 154 787</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec galeria" aria-labelledby="h-gal">
+ <div class="wrap gal-head">
+  <h2 id="h-gal">Rowery z warsztatu</h2>
+  <div class="gal-nav"><button type="button" data-d="-1" aria-label="Poprzednie zdjęcia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-d="1" aria-label="Następne zdjęcia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 5l7 7-7 7"/></svg></button></div>
+ </div>
+ <div class="pas" id="pas" tabindex="0" aria-label="Zdjęcia rowerów po serwisie, przewiń w bok">
+  <figure><img src="img/rower58-420.webp" srcset="img/rower58-420.webp 420w, img/rower58-640.webp 640w" sizes="(max-width:640px) 72vw, 330px" width="420" height="560" loading="lazy" alt="Rower gravelowy z bagażnikiem po serwisie"></figure>
+  <figure><img src="img/rower28-420.webp" srcset="img/rower28-420.webp 420w, img/rower28-640.webp 640w" sizes="(max-width:640px) 72vw, 330px" width="420" height="560" loading="lazy" alt="Rower enduro Lapierre po serwisie"></figure>
+  <figure><img src="img/rower07-420.webp" srcset="img/rower07-420.webp 420w, img/rower07-640.webp 640w" sizes="(max-width:640px) 72vw, 330px" width="420" height="560" loading="lazy" alt="Zacisk hamulca tarczowego w rowerze górskim"></figure>
+  <figure><img src="img/rower32-420.webp" srcset="img/rower32-420.webp 420w, img/rower32-640.webp 640w" sizes="(max-width:640px) 72vw, 330px" width="420" height="560" loading="lazy" alt="Rower górski z pełnym zawieszeniem po przeglądzie"></figure>
+  <figure><img src="img/rower21-420.webp" srcset="img/rower21-420.webp 420w, img/rower21-640.webp 640w" sizes="(max-width:640px) 72vw, 330px" width="420" height="560" loading="lazy" alt="Rower Kross w warsztacie ReBike"></figure>
+  <figure><img src="img/rower43-420.webp" srcset="img/rower43-420.webp 420w, img/rower43-640.webp 640w" sizes="(max-width:640px) 72vw, 330px" width="420" height="560" loading="lazy" alt="Napęd SRAM w rowerze górskim"></figure>
+  <figure><img src="img/rower37-420.webp" srcset="img/rower37-420.webp 420w, img/rower37-640.webp 640w" sizes="(max-width:640px) 72vw, 330px" width="420" height="560" loading="lazy" alt="Rower gravelowy po serwisie"></figure>
+  <figure><img src="img/rower48-420.webp" srcset="img/rower48-420.webp 420w, img/rower48-640.webp 640w" sizes="(max-width:640px) 72vw, 330px" width="420" height="560" loading="lazy" alt="Rower górski z żółtą ramą po serwisie"></figure>
+  <figure><img src="img/rower25-420.webp" srcset="img/rower25-420.webp 420w, img/rower25-640.webp 640w" sizes="(max-width:640px) 72vw, 330px" width="420" height="560" loading="lazy" alt="Przerzutka tylna w rowerze enduro"></figure>
+  <figure><img src="img/rower42-420.webp" srcset="img/rower42-420.webp 420w, img/rower42-640.webp 640w" sizes="(max-width:640px) 72vw, 330px" width="420" height="560" loading="lazy" alt="Rower górski hardtail po przeglądzie"></figure>
+  <figure><img src="img/rower13-420.webp" srcset="img/rower13-420.webp 420w, img/rower13-640.webp 640w" sizes="(max-width:640px) 72vw, 330px" width="420" height="560" loading="lazy" alt="Czarny rower górski po serwisie"></figure>
+  <figure><img src="img/rower59-420.webp" srcset="img/rower59-420.webp 420w, img/rower59-640.webp 640w" sizes="(max-width:640px) 72vw, 330px" width="420" height="560" loading="lazy" alt="Kaseta i hamulec roweru gravelowego"></figure>
+  <figure><img src="img/rower54-420.webp" srcset="img/rower54-420.webp 420w, img/rower54-640.webp 640w" sizes="(max-width:640px) 72vw, 330px" width="420" height="560" loading="lazy" alt="Srebrny rower górski po serwisie"></figure>
+  <figure><img src="img/rower69-420.webp" srcset="img/rower69-420.webp 420w, img/rower69-640.webp 640w" sizes="(max-width:640px) 72vw, 330px" width="420" height="560" loading="lazy" alt="Rower elektryczny z pełnym zawieszeniem"></figure>
+ </div>
+</section>
+
+<section class="sec opinie" id="opinie" aria-labelledby="h-op">
+ <div class="wrap">
+  <div class="op-head"><h2 id="h-op">Opinie klientów</h2><div class="nota"><b>5,0</b><span>średnia z 35 opinii w Google</span></div></div>
+  <div class="op-grid">
+   <blockquote class="op"><span class="gw" aria-label="5 na 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Podczas wycieczki pojawił się problem z rowerem, a Pan bez problemu naprawił go od ręki. Szybko, sprawnie i profesjonalnie.</p><footer>Paweł Sobiński</footer></blockquote>
+   <blockquote class="op"><span class="gw" aria-label="5 na 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Pełen profesjonalizm! Usługa wykonana szybko, rzetelnie, kontakt wyśmienity. Ceny adekwatne do usługi.</p><footer>Małgorzata Gniedziejko</footer></blockquote>
+   <blockquote class="op"><span class="gw" aria-label="5 na 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Rower został dokładnie sprawdzony i profesjonalnie naprawiony. Wszystko zostało zrobione starannie, sprawnie i bez zbędnego naciągania.</p><footer>Rafał Szymański</footer></blockquote>
+  </div>
+  <a class="op-link" href="https://share.google/vZAXe9lfv4v6LJbVP" rel="noopener">Wszystkie opinie w Google</a>
+ </div>
+</section>
+
+<section class="kontakt" id="kontakt" aria-labelledby="h-k">
+ <div class="wrap">
+  <h2 id="h-k">Umów serwis</h2>
+  <div class="k-grid">
+   <div class="dane">
+    <div><span class="w">Telefon</span><a class="tel" href="tel:+48503154787">503 154 787</a></div>
+    <div><span class="w">E-mail</span><a class="v" href="mailto:serwisrebike@gmail.com">serwisrebike@gmail.com</a></div>
+    <div><span class="w">Adres</span><span class="v">ul. Myśliwska 39, 55-100 Raszów<br>(gmina Trzebnica)</span></div>
+    <div><span class="w">Godziny otwarcia</span>
+     <table class="godz"><tbody>
+      <tr><td>Poniedziałek</td><td>10:00-14:00</td></tr>
+      <tr><td>Wtorek</td><td>12:00-17:00</td></tr>
+      <tr><td>Środa</td><td>12:00-17:00</td></tr>
+      <tr><td>Czwartek</td><td>10:00-14:00</td></tr>
+      <tr><td>Piątek</td><td>10:00-14:00</td></tr>
+      <tr><td>Sobota, niedziela</td><td>nieczynne</td></tr>
+     </tbody></table>
+    </div>
+    <div class="soc"><a href="https://www.facebook.com/ReBikeSerwis/" rel="noopener">Facebook</a><a href="https://www.instagram.com/rebike.serwis/" rel="noopener">Instagram</a></div>
+   </div>
+   <div class="mapa" id="mapa">
+    <div class="mapa-btn"><strong>Raszów, ul. Myśliwska 39</strong><span>pod Trzebnicą, wizyty po wcześniejszym umówieniu</span><button class="btn" type="button" id="mapa-on">Pokaż mapę dojazdu</button></div>
+   </div>
+  </div>
+ </div>
+ <footer class="stopka">
+  <div class="wrap">
+   <img src="img/logo-biale-400.webp" width="400" height="89" loading="lazy" alt="ReBike Serwis">
+   <span>&copy; 2026 ReBike Serwis Rowerowy Wojciech Maleszka</span>
+   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=rebikeserwis.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+ </footer>
+</section>
+</main>
+
+<script>
+(function(){
+ var b=document.getElementById('burger'),n=document.getElementById('nav');
+ function zamknij(){document.body.classList.remove('menu-on');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Otwórz menu')}
+ b.addEventListener('click',function(){var on=document.body.classList.toggle('menu-on');b.setAttribute('aria-expanded',on);b.setAttribute('aria-label',on?'Zamknij menu':'Otwórz menu')});
+ n.addEventListener('click',function(e){if(e.target.closest('a'))zamknij()});
+ // galeria: przeciąganie myszą + strzałki
+ var p=document.getElementById('pas'),x0=0,s0=0,dn=false,mv=false;
+ p.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;dn=true;mv=false;x0=e.clientX;s0=p.scrollLeft});
+ window.addEventListener('pointermove',function(e){if(!dn)return;var d=e.clientX-x0;if(Math.abs(d)>4){mv=true;p.classList.add('drag')}p.scrollLeft=s0-d});
+ window.addEventListener('pointerup',function(){if(!dn)return;dn=false;p.classList.remove('drag')});
+ document.querySelectorAll('.gal-nav button').forEach(function(k){k.addEventListener('click',function(){var f=p.querySelector('figure');p.scrollBy({left:(f.offsetWidth+16)*2*k.dataset.d,behavior:'smooth'})})});
+ // mapa dopiero po kliknięciu
+ document.getElementById('mapa-on').addEventListener('click',function(){var m=document.getElementById('mapa');m.innerHTML='<iframe title="Mapa dojazdu do ReBike Serwis" src="https://www.google.com/maps?q=ReBike+Serwis+rowerowy,+My%C5%9Bliwska+39,+55-100+Rasz%C3%B3w&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>'});
+ // aktywna pozycja menu
+ var linki=[].slice.call(n.querySelectorAll('a[href^="#"]'));
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(w){w.forEach(function(x){if(x.isIntersecting){linki.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+x.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});linki.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s)io.observe(s)})}
+})();
+</script>
+</body>
+</html>
